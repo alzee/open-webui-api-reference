@@ -1,0 +1,23 @@
+[book]
+authors = ["Al Zee"]
+language = "en"
+src = "src"
+title = "open-webui-api-reference"
+
+[output.html]
+#theme = "my-theme"
+#default-theme = "light"
+#preferred-dark-theme = "navy"
+#no-section-label = true
+git-repository-url = "https://github.com/alzee/open-webui-api-docs"
+additional-js = ["js/mermaid.min.js", "js/mermaid-init.js"]
+additional-css = ["css/z.css"]
+
+[output.html.fold]
+
+[preprocessor]
+
+[preprocessor.mermaid]
+command = "mdbook-mermaid"
+#enable = true
+#level = 0
